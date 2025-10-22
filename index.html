@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PulseFit — Health & Fitness</title>
+  <link rel="icon" type="image/png" href="./images/logo.JPG">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">KF</div>
+        <div>
+          <h1>KurtFit</h1>
+          <div class="muted" style="font-size:12px">Health · Workouts · Nutrition</div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#workouts">Workouts</a>
+        <a href="#diet">Diet Tips</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#testimonials">Testimonials</a>
+        <a class="cta" href="#join">Join</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="card hero-left">
+        <h2>Train smarter. Eat better. Live healthier.</h2>
+        <p>Guided workout plans, evidence-based diet tips, certified trainers, and real success stories — all in one beautiful, fast page.</p>
+        <div class="hero-ctas">
+          <a class="btn" href="#workouts">Browse Workouts</a>
+          <a class="btn ghost" href="#diet">Diet Tips</a>
+        </div>
+
+        <div class="stats">
+          <div class="stat"><h3>1.2k+</h3><p>Active Members</p></div>
+          <div class="stat"><h3>180+</h3><p>Workout Plans</p></div>
+          <div class="stat"><h3>25</h3><p>Certified Trainers</p></div>
+        </div>
+      </div>
+
+      <aside class="hero-right">
+        <div class="card hero-image">
+          <div>
+            <strong>Featured Program</strong>
+            <div class="muted">12-week Strength & Conditioning</div>
+          </div>
+        </div>
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div class="muted">Next Live Class</div>
+              <div style="font-weight:700">HIIT — 45 min</div>
+            </div>
+            <div style="text-align:right">
+              <div class="muted">Level</div>
+              <div>Intermediate</div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- WORKOUTS -->
+    <section id="workouts">
+      <h3>Workouts</h3>
+      <div class="card tabs">
+        <input type="radio" name="tabs" id="tab1" checked>
+        <input type="radio" name="tabs" id="tab2">
+        <input type="radio" name="tabs" id="tab3">
+
+        <div class="tab-labels">
+          <label for="tab1">Strength</label>
+          <label for="tab2">Cardio</label>
+          <label for="tab3">Mobility</label>
+        </div>
+
+        <div class="tab-content">
+          <div class="tab t1">
+            <div class="grid-3">
+              <div class="workout-card">
+                <h4>Full-Body Strength</h4>
+                <div class="workout-meta">4 days · Hypertrophy · 45–60 min</div>
+                <p class="muted">Compound lifts, progressive overload, and accessory work for balance.</p>
+              </div>
+              <div class="workout-card">
+                <h4>Lower Strength Blast</h4>
+                <div class="workout-meta">3 days · Power · 40–50 min</div>
+                <p class="muted">Squat-centric program with dynamic effort days.</p>
+              </div>
+              <div class="workout-card">
+                <h4>Upper Push/Pull</h4>
+                <div class="workout-meta">3 days · Strength · 35–45 min</div>
+                <p class="muted">Focused on pressing and rowing progressions for shoulder health.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab t2">
+            <div class="grid-3">
+              <div class="workout-card">
+                <h4>HIIT Cardio</h4>
+                <div class="workout-meta">20–30 min · High intensity</div>
+                <p class="muted">Intervals designed to boost conditioning and burn calories.</p>
+              </div>
+              <div class="workout-card">
+                <h4>Endurance Runner</h4>
+                <div class="workout-meta">4 days · Progressive mileage</div>
+                <p class="muted">Plans for 5K–Half Marathon progression.</p>
+              </div>
+              <div class="workout-card">
+                <h4>Cardio Strength Mix</h4>
+                <div class="workout-meta">3 days · Hybrid</div>
+                <p class="muted">Short strength circuits combined with metabolic conditioning.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab t3">
+            <div class="grid-3">
+              <div class="workout-card">
+                <h4>Daily Mobility</h4>
+                <div class="workout-meta">10–20 min · Daily</div>
+                <p class="muted">Joint-specific routines to keep you injury-free.</p>
+              </div>
+              <div class="workout-card">
+                <h4>Flex & Recover</h4>
+                <div class="workout-meta">2 days · Recovery</div>
+                <p class="muted">Active recovery with foam rolling and breathing cues.</p>
+              </div>
+              <div class="workout-card">
+                <h4>Yoga for Athletes</h4>
+                <div class="workout-meta">2–3 days · Mobility + Strength</div>
+                <p class="muted">Build flexibility while maintaining strength.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIET -->
+    <section id="diet">
+      <h3>Diet Tips</h3>
+      <div class="card accordion">
+        <input type="checkbox" id="a1">
+        <label for="a1">Macronutrients: How to balance protein, carbs, fats</label>
+        <div class="panel"><p class="muted">Focus on protein for recovery (1.4–2.0 g/kg for active people), choose slower-digesting carbs around workouts, and include healthy fats for hormone health.</p></div>
+
+        <input type="checkbox" id="a2">
+        <label for="a2">Meal timing & pre/post workout nutrition</label>
+        <div class="panel"><p class="muted">Pre-workout: carb + protein 60–90 mins before. Post-workout: protein + carb within 1–2 hrs to recover faster.</p></div>
+
+        <input type="checkbox" id="a3">
+        <label for="a3">Supplements: what helps (and what doesn't)</label>
+        <div class="panel"><p class="muted">Useful: protein powder, creatine, vitamin D. Less useful: fat burners. Focus on whole foods first.</p></div>
+      </div>
+    </section>
+
+    <!-- TRAINERS -->
+    <section id="trainers">
+      <h3>Meet the Trainers</h3>
+      <div class="trainers card">
+        <div class="trainer">
+          <img src="./images/pic1.JPG" alt="Trainer 1">
+          <h4>Alex Moreno</h4>
+          <p class="muted">Strength Coach · 8 yrs</p>
+        </div>
+        <div class="trainer">
+          <img src="./images/pic2.jpg" alt="Trainer 2">
+          <h4>Daniel Padilla</h4>
+          <p class="muted">Nutritionist & PT · 6 yrs</p>
+        </div>
+        <div class="trainer">
+          <img src="./images/pic3.JPG" alt="Trainer 3">
+          <h4>Marcus V.</h4>
+          <p class="muted">HIIT & Conditioning</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials">
+      <h3>What members say</h3>
+      <div class="card carousel">
+        <input type="radio" id="s1" name="s" checked>
+        <input type="radio" id="s2" name="s">
+        <input type="radio" id="s3" name="s">
+
+        <div class="slides">
+          <div class="slide">
+            <strong>“Lost 12kg in 4 months — sustainable and well-coached.”</strong>
+            <p class="muted">— Jessica R.</p>
+          </div>
+          <div class="slide">
+            <strong>“The strength program helped me break plateaus and feel stronger.”</strong>
+            <p class="muted">— Daniel T.</p>
+          </div>
+          <div class="slide">
+            <strong>“Love the meal tips — easy to follow and realistic.”</strong>
+            <p class="muted">— Maya L.</p>
+          </div>
+        </div>
+
+        <div class="dots">
+          <label for="s1"></label>
+          <label for="s2"></label>
+          <label for="s3"></label>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOIN -->
+    <section id="join">
+      <div class="card grid-2">
+        <div>
+          <h3>Ready to start?</h3>
+          <p class="muted">Join a program tailored to your goals. No contracts — cancel anytime.</p>
+          <a class="btn" href="#">Get Started</a>
+        </div>
+
+        <form>
+          <input type="text" placeholder="Full name" class="input">
+          <input type="email" placeholder="Email" class="input">
+          <select class="input">
+            <option>Lose fat</option>
+            <option>Build muscle</option>
+            <option>Improve conditioning</option>
+          </select>
+          <a class="btn" href="#">Join Now</a>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <strong>© 2025 KurtFit</strong>
+      <div><a href="#">Privacy</a> · <a href="#">Terms</a></div>
+    </footer>
+  </div>
+</body>
+</html>
